@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  padding: 24px;
+}
+
+.project-card {
+  width: 390px;
+  border: 1px solid #d9e0f2;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 10px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(28, 47, 87, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 16px 35px rgba(28, 47, 87, 0.2);
+}
+
+.project-label {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #4f46e5;
+}
+
+.project-card h3 {
+  margin: 0 0 14px;
+  color: #1c2f57;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #e8ecf7;
+}
+
+.project-summary {
+  margin: 0 0 12px;
+  line-height: 1.5;
+  color: #384860;
+}
+
+.project-highlights,
+.tech-stack {
+  background-color: #f8faff;
+  border: 1px solid #e8ecf7;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.project-card h4 {
+  margin: 0 0 10px;
+  color: #263b64;
+}
+
+.project-card ul {
+  margin: 0 0 0 20px;
+  padding: 0;
+  color: #34435c;
+}
+
+.project-card li {
+  margin-bottom: 6px;
+}
+
+.card-footer {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.view-project-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.view-project-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.source-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #e6ecff;
+  color: #223355;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.source-btn:hover {
+  background-color: #d5e0ff;
+}
+
+@media (max-width: 600px) {
+  .project-card {
+    width: 90%;
+  }
+}
